@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/maps/(.*)",
+      "destination": "https://maps.apple.com/$1"
+    },
+    {
+      "source": "/cdn/(.*)",
+      "destination": "https://cdn.apple-mapkit.com/$1"
+    }
+  ]
+}
